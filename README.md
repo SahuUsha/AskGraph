@@ -1,8 +1,8 @@
-# 🚀 QueryVista — AI-Powered Database Migration Platform
+# 🚀 AskGraph — AI-Powered Database Migration Platform and NLP TO SQL
 
 > **Migrate data between any databases with AI-generated schema mapping and human-in-the-loop approval.**
 
-QueryVista is a comprehensive ETL (Extract, Transform, Load) platform that enables migrating data between different database systems — SQL to NoSQL, NoSQL to SQL, or any combination. The platform uses **Azure OpenAI GPT-4o** to intelligently draft migration schemas, provides a **human-in-the-loop review** process, and executes migrations with full validation.
+AskGraph is a comprehensive ETL (Extract, Transform, Load) platform that enables migrating data between different database systems — SQL to NoSQL, NoSQL to SQL, or any combination. The platform uses **Azure OpenAI GPT-4o** to intelligently draft migration schemas, provides a **human-in-the-loop review** process, and executes migrations with full validation.
 
 ---
 
@@ -315,4 +315,4 @@ This project is for educational and portfolio purposes.
 
 ---
 
-Built with ❤️ by the QueryVista team.
+Built with ❤️ by the AskGraph team.
